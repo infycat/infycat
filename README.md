@@ -12,6 +12,7 @@
 
 - **[McpNet](https://github.com/infycat/McpNet)** — 基於 SunnyNet 的網絡抓包與 MCP 工具，支援 HTTP/HTTPS、WebSocket、TCP/UDP 與本地插件解碼。
 - **[AgentBridge](https://github.com/infycat/AgentBridge)** — Windows 本機多 Agent 協作工作台，讓 Codex 與 Antigravity 共用工位、工單與階段路線圖。
+- **[codex-unlimit](https://github.com/infycat/codex-unlimit)** — 本機 OpenAI 相容 API 閘道與網頁工作台，零依賴 Node.js，支援平行子代理與 Codex Desktop 橋接。
 - **[CA-Certificate](https://github.com/infycat/CA-Certificate)** — 本機憑證管理工具，附 MCP 介面，可簽發、檢視與匯出憑證鏈。
 
 ### Android 與自動化
